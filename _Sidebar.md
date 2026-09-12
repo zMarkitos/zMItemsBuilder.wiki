@@ -28,3 +28,6 @@
 - [[Item Identity System|Home#13-item-identity-system]]
 - [[Languages|Home#14-languages]]
 - [[Security Notes|Home#15-security-notes]]
+
+**Templates**
+- [BoxPvP](https://github.com/zMarkitos/zMItemsBuilder/wiki/BoxPvP-Template)
