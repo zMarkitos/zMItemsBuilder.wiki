@@ -10,7 +10,7 @@ Custom items, kits, and scalable progression for Paper/Spigot servers.
 ## Table of Contents
 
 1. Overview
-2. Installation & Files
+2. Installation and Files
 3. Creating Your First Item
 4. config.yml
 5. Commands
@@ -18,7 +18,7 @@ Custom items, kits, and scalable progression for Paper/Spigot servers.
 7. Item Fields Reference (items.yml)
 8. Progression System
 9. Groups (Kits)
-10. data.yml — Effects, Actions & Cooldowns
+10. data.yml: Effects, Actions and Cooldowns
 11. Behavior Flags
 12. Placeholders
 13. Item Identity System
@@ -44,7 +44,7 @@ Everything is loaded on startup and can be reloaded live with `/zmitems reload`.
 
 ---
 
-## 2. Installation & Files
+## 2. Installation and Files
 
 1. Drop the `.jar` into your `plugins/` folder.
 2. Restart the server.
@@ -488,7 +488,7 @@ groups:
 
 ---
 
-## 10. data.yml — Effects, Actions & Cooldowns
+## 10. data.yml: Effects, Actions and Cooldowns
 
 While `items.yml` defines what an item *looks like*, `data.yml` defines what it *does*. It is keyed by `id_item`, and is normally edited through commands rather than by hand.
 
