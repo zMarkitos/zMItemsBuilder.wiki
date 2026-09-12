@@ -9,23 +9,21 @@ Custom items, kits, and scalable progression for Paper/Spigot servers.
 
 ## Table of Contents
 
-1. Overview
-2. Installation and Files
-3. Creating Your First Item
-4. config.yml
-5. Commands
-6. Permissions
-7. Item Fields Reference (items.yml)
-8. Progression System
-9. Groups (Kits)
-10. data.yml: Effects, Actions and Cooldowns
-11. Behavior Flags
-12. Placeholders
-13. Item Identity System
-14. Languages
-15. Security Notes
-
-*(Use the page outline/sidebar to jump to any section.)*
+1. [Overview](#1-overview)
+2. [Installation and Files](#2-installation-and-files)
+3. [Creating Your First Item](#3-creating-your-first-item)
+4. [config.yml](#4-configyml)
+5. [Commands](#5-commands)
+6. [Permissions](#6-permissions)
+7. [Item Fields Reference (items.yml)](#7-item-fields-reference-itemsyml)
+8. [Progression System](#8-progression-system)
+9. [Groups (Kits)](#9-groups-kits)
+10. [data.yml: Effects, Actions and Cooldowns](#10-datayml-effects-actions-and-cooldowns)
+11. [Behavior Flags](#11-behavior-flags)
+12. [Placeholders](#12-placeholders)
+13. [Item Identity System](#13-item-identity-system)
+14. [Languages](#14-languages)
+15. [Security Notes](#15-security-notes)
 
 ---
 
