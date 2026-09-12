@@ -31,3 +31,4 @@
 
 **Templates**
 - [BoxPvP](https://github.com/zMarkitos/zMItemsBuilder/wiki/BoxPvP-Template)
+- [FullPvP](https://github.com/zMarkitos/zMItemsBuilder/wiki/FullPvP-Template)
